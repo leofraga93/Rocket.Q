@@ -1,29 +1,46 @@
 # Rocket.Q
- 
-## 💻 Projeto
 
-O Rocket.Q é uma aplicação de interação através de perguntas, sendo possível criar uma sala para internautas anônimos fazerem perguntas e o criador da sala em posse de uma senha gerenciar essas perguntas e marcar como lidas.
+Aplicação web para criação de salas de perguntas anônimas, com senha administrativa para gerenciamento das questões e marcação de leitura.
 
-## 🚀 Tecnologias
+## Status
 
-Esse projeto foi desenvolvido com as seguintes tecnologias:
+**Projeto de estudo concluído**, desenvolvido durante formação da Rocketseat.
 
+## Stack
+
+- Node.js
+- JavaScript
+- Express
+- EJS
+- SQLite
 - HTML
 - CSS
-- JavaScript
-- NodeJS
-- EJS
-- Express
-- SQLite
 
-## 🔖 Layout
+## Funcionalidades implementadas
 
-Você pode visualizar o layout do projeto através [desse link](https://www.figma.com/community/file/1009821158959690135/Roquet.q). É necessário ter conta no [Figma](https://figma.com) para acessá-lo.
+- Criação de salas.
+- Proteção da sala por senha.
+- Envio de perguntas anônimas.
+- Exclusão de perguntas.
+- Marcação de perguntas como lidas.
+- Persistência local em SQLite.
 
-## :memo: Licença
+## Como executar
 
-Esse projeto está sob a licença MIT. Veja o arquivo [LICENSE](.github/LICENSE.md) para mais detalhes.
+Pré-requisitos: Node.js e npm.
 
----
+```bash
+npm ci
+npm run init-db
+npm start
+```
 
-Feito com ♥ by Rocketseat :wave: [Participe da nossa comunidade!](https://discordapp.com/invite/gCRAFhc)
+## Testes e CI
+
+Não foram identificados testes automatizados ou GitHub Actions.
+
+## Repositório e contato
+
+- Repositório: https://github.com/leofraga93/Rocket.Q
+- LinkedIn: https://linkedin.com/in/leofraga93
+
